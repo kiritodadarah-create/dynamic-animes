@@ -1,0 +1,23 @@
+[build]
+  publish = "public"
+  command = "npm install"
+[build.environment]
+  NODE_VERSION = "22"
+[functions]
+  node_bundler = "esbuild"
+[[redirects]]
+  from = "/api/catalog"
+  to = "/.netlify/functions/catalog"
+  status = 200
+[[redirects]]
+  from = "/api/status"
+  to = "/.netlify/functions/status"
+  status = 200
+[[redirects]]
+  from = "/api/sync"
+  to = "/.netlify/functions/sync-background"
+  status = 200
+[[redirects]]
+  from = "/api/admin"
+  to = "/.netlify/functions/admin"
+  status = 200
