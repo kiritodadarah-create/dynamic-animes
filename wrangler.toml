@@ -5,4 +5,4 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "dynamic-animes"
-database_id = "SUBSTITUA_PELO_ID_D1"
+database_id = "575af447-648a-4cb7-9f11-553d09707a38"
