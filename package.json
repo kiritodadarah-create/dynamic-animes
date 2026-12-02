@@ -1,1 +1,17 @@
-{"name":"dynamic-animes","version":"4.1.0","private":true,"type":"module","dependencies":{"@netlify/blobs":"^9.1.0","cheerio":"1.0.0"}}
+{
+  "name": "dynamic-animes",
+  "version": "4.2.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "cheerio": "1.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public",
+    "deploy:sync": "wrangler deploy --config wrangler.worker.toml"
+  }
+}

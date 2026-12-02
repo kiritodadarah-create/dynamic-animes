@@ -1,0 +1,11 @@
+name = "dynamic-animes-sync"
+main = "src/router.js"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false
+[triggers]
+crons = ["0 */2 * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "dynamic-animes"
+database_id = "SUBSTITUA_PELO_ID_D1"
