@@ -25,3 +25,7 @@
   from = "/api/episodes"
   to = "/.netlify/functions/episodes"
   status = 200
+[[redirects]]
+  from = "/api/player"
+  to = "/.netlify/functions/player"
+  status = 200
